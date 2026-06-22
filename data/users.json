@@ -1,0 +1,9 @@
+[
+  {
+    "id": "u1",
+    "username": "admin",
+    "passwordHash": "$2a$10$7Q.Y0v.7Y0v.7Y0v.7Y0v.u",
+    "name": "Алексей Иванов",
+    "role": "author"
+  }
+]

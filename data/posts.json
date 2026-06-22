@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "slug": "vvedenie-v-nextjs-app-router",
+    "title": "Введение в Next.js App Router",
+    "excerpt": "Полный обзор новой файловой системы маршрутизации в Next.js 13+ и её преимуществ.",
+    "content": "# Введение в Next.js App Router\n\nApp Router приносит множество новых возможностей...",
+    "author": "Алексей Иванов",
+    "date": "2026-06-01",
+    "tags": ["nextjs", "react", "frontend"],
+    "readTime": 5,
+    "status": "published",
+    "comments": [
+      { "id": "c1", "author": "Мария", "text": "Отличная статья, спасибо!", "date": "2026-06-02" }
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "server-components-vs-client",
+    "title": "Server Components vs Client Components",
+    "excerpt": "Разбираемся, когда использовать серверные, а когда клиентские компоненты в Next.js.",
+    "content": "# Server Components vs Client Components\n\nГлавное правило: по умолчанию используйте серверные компоненты...",
+    "author": "Дмитрий Петров",
+    "date": "2026-06-05",
+    "tags": ["nextjs", "performance"],
+    "readTime": 8,
+    "status": "published",
+    "comments": []
+  },
+  {
+    "id": "3",
+    "slug": "chernovik-stati",
+    "title": "Черновик: Будущее JavaScript",
+    "excerpt": "Это черновик, он не должен отображаться в публичном списке.",
+    "content": "Текст черновика...",
+    "author": "Алексей Иванов",
+    "date": "2026-06-10",
+    "tags": ["javascript"],
+    "readTime": 3,
+    "status": "draft",
+    "comments": []
+  }
+]
