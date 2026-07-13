@@ -1,8 +1,8 @@
 [
   {
     "id": "1",
-    "slug": "vvedenie-v-nextjs-app-router",
-    "title": "Введение в Next.js App Router",
+    "slug": "vvedenie-v-nextjs",
+    "title": "Введение в Next.js",
     "excerpt": "Полный обзор новой файловой системы маршрутизации в Next.js 13+ и её преимуществ.",
     "content": "# Введение в Next.js App Router\n\nApp Router приносит множество новых возможностей...",
     "author": "Алексей Иванов",
@@ -16,10 +16,10 @@
   },
   {
     "id": "2",
-    "slug": "server-components-vs-client",
-    "title": "Server Components vs Client Components",
-    "excerpt": "Разбираемся, когда использовать серверные, а когда клиентские компоненты в Next.js.",
-    "content": "# Server Components vs Client Components\n\nГлавное правило: по умолчанию используйте серверные компоненты...",
+    "slug": "server-components",
+    "title": "Server Components",
+    "excerpt": "Разбираемся с серверными компонентами...",
+    "content": "# Server Components\n\nГлавное правило: по умолчанию используйте серверные компоненты...",
     "author": "Дмитрий Петров",
     "date": "2026-06-05",
     "tags": ["nextjs", "performance"],
@@ -29,9 +29,9 @@
   },
   {
     "id": "3",
-    "slug": "chernovik-stati",
-    "title": "Черновик: Будущее JavaScript",
-    "excerpt": "Это черновик, он не должен отображаться в публичном списке.",
+    "slug": "chernovik",
+    "title": "Черновик статьи",
+    "excerpt": "Это черновик",
     "content": "Текст черновика...",
     "author": "Алексей Иванов",
     "date": "2026-06-10",
